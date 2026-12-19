@@ -1,0 +1,11 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+
+*.log
+
+venv/
+
+/data/untracked_results/
+input_graphs
